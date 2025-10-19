@@ -1,7 +1,8 @@
 const mongoose  = require('mongoose');
+require('dotenv').config(); 
 
 // define the mongoDB connection URL
-const mongoURL = 'mongodb+srv://bagrivishnu2k24:taskflow25@cluster0.xu7axf4.mongodb.net/hotelDB';
+const mongoURL = process.env.DB_URL ;
 
 //set up mongoDB connection
 mongoose.connect(mongoURL)
