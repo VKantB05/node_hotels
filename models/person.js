@@ -28,11 +28,12 @@ const personSchema = new mongoose.Schema({
   },
   salary:{
     type: Number,
-    required: true
+    required : true
   }
 });
 
 // Create a model for the Person schema
 const Person = mongoose.model('Person', personSchema);
 
+// added comment for testing git
 module.exports = Person;
