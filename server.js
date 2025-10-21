@@ -34,7 +34,7 @@ const personRoutes = require('./routes/PersonRoute');
 
 //use the router files 
 app.use('/',MenuItemRoutes);
-app.use('/',localAuthMiddleware,personRoutes);
+app.use('/',personRoutes);
 
 app.listen(PORT, () => {
   console.log('Server is running on port http://localhost:3000/');
